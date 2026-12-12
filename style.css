@@ -82,6 +82,10 @@
         line-height: 1.5;
     }
 
+    :is(h1, h2, h3) {
+        line-height: 1;
+    }
+
     p {
         text-wrap: pretty;
         overflow-wrap: break-word;
@@ -147,5 +151,10 @@
 
     :is(.recipe__section, .recipe__header--content) {
         padding: var(--space-m);
+    }
+
+    .recipe__title {
+        color: var(--clr-primary-900);
+        font-size: var(--step-h1);
     }
 }
