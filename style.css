@@ -139,3 +139,16 @@
         white-space: nowrap;
     }
 }
+
+@layer layout {
+    body {
+        font-family: var(--ff-base);
+        font-weight: var(--fw-reg);
+        background-color: var(--clr-neutral-100);
+        color: var(--clr-primary-600);
+        font-size: var(--step-0);
+        
+    }
+
+    
+}
