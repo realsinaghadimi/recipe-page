@@ -46,12 +46,78 @@
 
     /* Spaces */
 
-    --space-3xs: clamp(0.5rem, 0.456rem + 0.1878vw, 0.625rem);    /* 8 -> 10 */
+    --space-3xs: clamp(0.5rem, 0.456rem + 0.1878vw, 0.625rem); /* 8 -> 10 */
     --space-2xs: clamp(0.75rem, 0.684rem + 0.2817vw, 0.9375rem); /* 12 -> 15 */
-    --space-xs: clamp(1rem, 0.912rem + 0.3756vw, 1.25rem);       /* 16 -> 20 */
-    --space-s: clamp(1.5rem, 1.368rem + 0.5634vw, 1.875rem);     /* 24 -> 30 */
-    --space-m: clamp(2rem, 1.8239rem + 0.7512vw, 2.5rem);        /* 32 -> 40 */
-    --space-l: clamp(3rem, 2.7359rem + 1.1268vw, 3.75rem);       /* 48 -> 60 */
-    --space-xl: clamp(4rem, 3.6479rem + 1.5023vw, 5rem);         /* 64 -> 80 */
-    --space-2xl: clamp(6rem, 5.4718rem + 2.2535vw, 7.5rem);      /* 96 -> 120 */
+    --space-xs: clamp(1rem, 0.912rem + 0.3756vw, 1.25rem); /* 16 -> 20 */
+    --space-s: clamp(1.5rem, 1.368rem + 0.5634vw, 1.875rem); /* 24 -> 30 */
+    --space-m: clamp(2rem, 1.8239rem + 0.7512vw, 2.5rem); /* 32 -> 40 */
+    --space-l: clamp(3rem, 2.7359rem + 1.1268vw, 3.75rem); /* 48 -> 60 */
+    --space-xl: clamp(4rem, 3.6479rem + 1.5023vw, 5rem); /* 64 -> 80 */
+    --space-2xl: clamp(6rem, 5.4718rem + 2.2535vw, 7.5rem); /* 96 -> 120 */
+}
+
+@layer reset {
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    * {
+        margin: 0;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    body {
+        min-block-size: 100svh;
+        line-height: 1.5;
+    }
+
+    :is(h1, h2, h3, h4, h5, h6) {
+        text-wrap: balance;
+    }
+
+    p {
+        text-wrap: pretty;
+        overflow-wrap: break-word;
+    }
+
+    :is(img, picture, video, canvas, svg) {
+        display: block;
+        max-inline-size: 100%;
+    }
+
+    :is(img, video) {
+        block-size: auto;
+    }
+
+    :is(input, button, textarea, select) {
+        font: inherit;
+    }
+
+    button:not(:disabled) {
+        cursor: pointer;
+    }
+
+    table {
+        border-collapse: collapse;
+        border-spacing: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+        html {
+            scroll-behavior: smooth;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+            scroll-behavior: auto;
+        }
+    }
 }
