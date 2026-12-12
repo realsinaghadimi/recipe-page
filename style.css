@@ -1,0 +1,57 @@
+@font-face {
+    font-family: "Young Serif";
+    font-display: swap;
+    font-weight: 100 900;
+    src: url("assets/images/fonts/young-serif/YoungSerif-Regular.ttf")
+        format("truetype");
+}
+@font-face {
+    font-family: "Outfit";
+    font-display: swap;
+    font-weight: 100 900;
+    src: url("assets/images/fonts/outfit/Outfit-VariableFont_wght.ttf")
+        format("truetype");
+}
+
+:root {
+    /* colors */
+
+    --clr-neutral-100: hsl(0, 0%, 100%);
+
+    --clr-primary-100: hsl(30, 54%, 90%);
+    --clr-primary-150: hsl(30, 18%, 87%);
+    --clr-primary-600: hsl(30, 10%, 34%);
+    --clr-primary-900: hsl(24, 5%, 18%);
+
+    --clr-secondary-800: hsl(14, 45%, 36%);
+
+    --clr-accent-800: hsl(332, 51%, 32%);
+    --clr-accent-50: hsl(330, 100%, 98%);
+
+    /* fonts */
+    --ff-base: "Young Serif", serif;
+    --ff-accent: Outfit, serif;
+    --fw-reg: 400;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+
+    /* fluid scales => fonts and spaces  */
+
+    /* Types */
+
+    --step-0: clamp(1rem, 1rem + 0vw, 1rem);
+    --step-h1: clamp(2.5rem, 2.3239rem + 0.7512vw, 3rem);
+    --step-h2-: clamp(1.75rem, 1.75rem + 0vw, 1.75rem);
+    --step-h3: clamp(1.25rem, 1.25rem + 0vw, 1.25rem);
+
+    /* Spaces */
+
+    --space-3xs: clamp(0.5rem, 0.456rem + 0.1878vw, 0.625rem);    /* 8 -> 10 */
+    --space-2xs: clamp(0.75rem, 0.684rem + 0.2817vw, 0.9375rem); /* 12 -> 15 */
+    --space-xs: clamp(1rem, 0.912rem + 0.3756vw, 1.25rem);       /* 16 -> 20 */
+    --space-s: clamp(1.5rem, 1.368rem + 0.5634vw, 1.875rem);     /* 24 -> 30 */
+    --space-m: clamp(2rem, 1.8239rem + 0.7512vw, 2.5rem);        /* 32 -> 40 */
+    --space-l: clamp(3rem, 2.7359rem + 1.1268vw, 3.75rem);       /* 48 -> 60 */
+    --space-xl: clamp(4rem, 3.6479rem + 1.5023vw, 5rem);         /* 64 -> 80 */
+    --space-2xl: clamp(6rem, 5.4718rem + 2.2535vw, 7.5rem);      /* 96 -> 120 */
+}
