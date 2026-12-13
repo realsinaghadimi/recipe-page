@@ -154,15 +154,16 @@
         margin: var(--space-m);
     }
 
-    .recipe__title {
-        color: var(--clr-primary-900);
-        font-size: var(--step-h1);
-    }
-
     .recipe__header--content {
         display: grid;
         gap: var(--space-m);
         font-family: var(--ff-accent);
+    }
+
+    .recipe__title {
+        color: var(--clr-primary-900);
+        font-size: var(--step-h1);
+        font-family: var(--ff-base);
     }
 
     .recipe__section--prepration {
