@@ -236,7 +236,7 @@
     }
 
     :is(.recipe__section--ingredients, .recipe__section--instruction) {
-        border-block-end: 1px solid var(--clr-primary-150);
+        border-block-end: 1px solid var(--clr-primary-100);
         padding-block-end: var(--space-m);
     }
     .recipe__ins-list {
