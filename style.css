@@ -259,4 +259,22 @@
             color: var(--clr-secondary-800);
         }
     }
+
+    table {
+        width: 100%;
+    }
+
+    td {
+        padding: var(--space-2xs) 0;
+        color: var(--clr-secondary-800);
+    }
+
+    td:first-child {
+        width: 50%;
+        padding-block-start: var(--space-m);
+    }
+
+    tr:not(:last-child) {
+        border-bottom: 1px solid var(--clr-primary-100);
+    }
 }
