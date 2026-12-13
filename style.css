@@ -162,6 +162,7 @@
     .recipe__header--content {
         display: grid;
         gap: var(--space-m);
+        font-family: var(--ff-accent);
     }
 
     .recipe__section--prepration {
@@ -183,6 +184,9 @@
     .recipe__prep-list {
         li {
             padding-inline-start: var(--space-s);
+        }
+        li:not(strong) {
+            font-family: var(--ff-accent);
         }
 
         strong {
