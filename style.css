@@ -150,6 +150,11 @@
         font-size: var(--step-0);
     }
 
+    .recipe {
+        width: min(100%, 40rem);
+        margin-inline: auto;
+    }
+
     :is(.recipe__section, .recipe__header--content) {
         margin: var(--space-m);
     }
